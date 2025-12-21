@@ -11,6 +11,11 @@ URL:		https://gnome-schedule.sourceforge.net/
 Source:		http://prdownloads.sourceforge.net/gnome-schedule/%{name}-%{version}.tar.gz
 Patch0:		gnome-schedule-1.1.0_fix_documentation_build.patch
 Buildroot:	%{_tmppath}/%{name}-%{version}-%{release}-buildroot
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires:	pygtk2.0-devel
 BuildRequires:	yelp
 BuildRequires:	at
